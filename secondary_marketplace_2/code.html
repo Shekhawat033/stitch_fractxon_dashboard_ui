@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FRACTXON | Digital Curator Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#ffffff",
+                        "on-surface": "#1b1b1b",
+                        "tertiary": "#00424f",
+                        "on-tertiary": "#aeecff",
+                        "primary": "#000000",
+                        "secondary-container": "#deccff",
+                        "primary-fixed": "#5e5e5e",
+                        "tertiary-container": "#008097",
+                        "on-secondary-container": "#25005a",
+                        "surface-container-low": "#f3f3f3",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-tertiary-fixed-variant": "#aeecff",
+                        "on-primary-fixed-variant": "#e2e2e2",
+                        "primary-container": "#3b3b3b",
+                        "secondary-fixed": "#d2bbff",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#bb9aff",
+                        "inverse-surface": "#303030",
+                        "outline-variant": "#c6c6c6",
+                        "surface-tint": "#5e5e5e",
+                        "outline": "#777777",
+                        "surface-container-highest": "#e2e2e2",
+                        "error-container": "#ffdad6",
+                        "inverse-primary": "#c6c6c6",
+                        "surface-bright": "#f9f9f9",
+                        "on-tertiary-container": "#ffffff",
+                        "on-surface-variant": "#474747",
+                        "on-primary": "#e2e2e2",
+                        "on-secondary-fixed": "#25005a",
+                        "surface-container-high": "#e8e8e8",
+                        "surface-container": "#eeeeee",
+                        "background": "#f9f9f9",
+                        "on-secondary-fixed-variant": "#4c00a9",
+                        "surface-variant": "#e2e2e2",
+                        "secondary": "#732ee4",
+                        "surface-dim": "#dadada",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-background": "#1b1b1b",
+                        "tertiary-fixed-dim": "#004e5d",
+                        "on-primary-container": "#ffffff",
+                        "on-primary-fixed": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#410002",
+                        "primary-fixed-dim": "#474747",
+                        "tertiary-fixed": "#00687b",
+                        "surface": "#f9f9f9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+        ::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface">
+<!-- TopAppBar -->
+<header class="bg-white/80 dark:bg-black/80 backdrop-blur-xl fixed top-0 w-full z-50 shadow-[0_20px_40px_rgba(0,0,0,0.04)]">
+<div class="flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="text-black dark:text-white active:scale-98 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<span class="text-xl font-bold tracking-tighter text-black dark:text-white font-['Inter'] tracking-tight">FRACTXON</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-black dark:text-white hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="text-black dark:text-white hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 space-y-10 max-w-md mx-auto">
+<!-- Section 1: Overview -->
+<section>
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-xs font-semibold tracking-widest uppercase text-outline">Market Overview</h2>
+<span class="text-[10px] text-secondary font-bold">LIVE UPDATES</span>
+</div>
+<div class="flex overflow-x-auto gap-4 pb-4 -mx-6 px-6 snap-x">
+<!-- Total Investment -->
+<div class="snap-center min-w-[280px] bg-surface-container-lowest p-6 rounded-lg shadow-[0_20px_40px_rgba(0,0,0,0.04)] flex flex-col justify-between h-48 border border-outline-variant/10">
+<div>
+<div class="flex justify-between items-start">
+<span class="text-[10px] font-bold tracking-widest uppercase text-outline">Total Investment</span>
+<span class="material-symbols-outlined text-primary" data-icon="account_balance_wallet">account_balance_wallet</span>
+</div>
+<h3 class="text-3xl font-bold tracking-tighter mt-4">₹4,82,000</h3>
+</div>
+<div class="flex items-center gap-2 text-green font-bold text-xs">
+<span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span>
+<span>+12.4% vs last month</span>
+</div>
+</div>
+<!-- Monthly Earnings -->
+<div class="snap-center min-w-[280px] bg-surface-container-lowest p-6 rounded-lg shadow-[0_20px_40px_rgba(0,0,0,0.04)] flex flex-col justify-between h-48 border border-outline-variant/10">
+<div>
+<div class="flex justify-between items-start">
+<span class="text-[10px] font-bold tracking-widest uppercase text-outline">Monthly Earnings</span>
+<span class="material-symbols-outlined text-primary" data-icon="payments">payments</span>
+</div>
+<h3 class="text-3xl font-bold tracking-tighter mt-4">₹12,450</h3>
+</div>
+<div class="flex items-center gap-2 text-primary font-medium text-xs">
+<span>Withdrawal in 3 days</span>
+</div>
+</div>
+<!-- Active Tokens -->
+<div class="snap-center min-w-[280px] bg-surface-container-lowest p-6 rounded-lg shadow-[0_20px_40px_rgba(0,0,0,0.04)] flex flex-col justify-between h-48 border border-outline-variant/10">
+<div>
+<div class="flex justify-between items-start">
+<span class="text-[10px] font-bold tracking-widest uppercase text-outline">Active Tokens</span>
+<span class="material-symbols-outlined text-primary" data-icon="token">token</span>
+</div>
+<h3 class="text-3xl font-bold tracking-tighter mt-4">18</h3>
+</div>
+<div class="flex items-center gap-2 text-secondary font-bold text-xs uppercase">
+<span>View Portfolio</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Investment Opportunities -->
+<section>
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-xl font-bold tracking-tight">Curation Alpha</h2>
+<button class="text-xs font-semibold text-outline">See All</button>
+</div>
+<div class="space-y-8">
+<!-- Listing 1 -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant/15">
+<div class="relative h-64">
+<img alt="" class="w-full h-full object-cover" data-alt="ultra-modern minimalist boutique brewery cafe interior with industrial concrete walls, warm ambient lighting, and sleek black furniture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA71JCf1hiJyO34iRhDBEOCsjmbqkPJyzPmfuN27L1FQvQP1iWsAUiSyjONNENgx21_f0N7OBuuF6uY3MrlxF9HcAkMxTzoiMHadF9NIO_v60b4Pajww1teFnMooCqf0GCtlA0MFRCTzj2_94Q3naI6mJZ3qCfkelrwRneGQYDvzEKKwfHEHmfM0XHo44uy61d35igQChZ4brOkU5LVS2V3X6agnLLkcl181PF0yvFO1kMXVlTZcXMAL3vk8EenfRCWOswb44SOI9g"/>
+<div class="absolute top-4 left-4 bg-primary text-white text-[10px] font-bold px-3 py-1.5 rounded-full tracking-widest uppercase">EXCLUSIVE</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-lg font-bold tracking-tight">The Grain House Brewery</h3>
+<p class="text-sm text-outline flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                                    Indiranagar, Bangalore
+                                </p>
+</div>
+<div class="text-right">
+<span class="text-green text-sm font-bold">14.2% ROI</span>
+</div>
+</div>
+<div class="mt-6 flex items-center justify-between pt-6 border-t border-surface-container-low">
+<div>
+<span class="block text-[10px] text-outline font-bold uppercase tracking-widest mb-1">Minimum</span>
+<p class="font-bold">₹500</p>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-full text-sm font-bold active:scale-95 transition-all">Invest</button>
+</div>
+</div>
+</div>
+<!-- Listing 2 -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden border border-outline-variant/15">
+<div class="relative h-64">
+<img alt="" class="w-full h-full object-cover" data-alt="high-end minimalist co-working space with floor to ceiling windows, lush indoor plants, and architectural wooden accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKZ4HvF6hd-3-0cfjyhHzoakSCXOQREfDi9TZXmcjydjKwizmsKNy336PDtCbMxSsz1ZTI6d9xQyc7ivnJc82wU93X6GbIuU3d2vJRtTZNcmpECL5nf-XzxaEn0uctacShRDVX4tezFkz0WHZ32QvMByx4i7xulvGZBFI2OV6KPv1vg0IDf4W4SdgzQtumbf4VtQAgz2bQscQYijRNy0ipgSiy7tjIGhp80AUcFDGKdi-MCKBt3DLZMI0F-1u1uWKp7zzjLUo2U9k"/>
+<div class="absolute top-4 left-4 bg-tertiary-container text-white text-[10px] font-bold px-3 py-1.5 rounded-full tracking-widest uppercase">FAST SELLING</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-lg font-bold tracking-tight">Solstice Workspace</h3>
+<p class="text-sm text-outline flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                                    Bandra West, Mumbai
+                                </p>
+</div>
+<div class="text-right">
+<span class="text-green text-sm font-bold">11.8% ROI</span>
+</div>
+</div>
+<div class="mt-6 flex items-center justify-between pt-6 border-t border-surface-container-low">
+<div>
+<span class="block text-[10px] text-outline font-bold uppercase tracking-widest mb-1">Minimum</span>
+<p class="font-bold">₹2,500</p>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-full text-sm font-bold active:scale-95 transition-all">Invest</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Portfolio & Governance -->
+<section class="grid grid-cols-1 gap-6">
+<!-- Portfolio Visualization -->
+<div class="bg-surface-container-lowest p-6 rounded-lg border border-outline-variant/15">
+<h2 class="text-xs font-bold tracking-widest uppercase text-outline mb-6 text-center">Asset Allocation</h2>
+<div class="flex justify-center relative py-4">
+<!-- Semi-circle Pie Chart Visual (Stylized CSS) -->
+<div class="relative w-48 h-48 rounded-full border-[12px] border-surface-container-low flex items-center justify-center">
+<div class="absolute inset-0 rounded-full border-[12px] border-secondary border-b-transparent border-l-transparent rotate-[45deg]"></div>
+<div class="absolute inset-0 rounded-full border-[12px] border-tertiary border-b-transparent border-r-transparent -rotate-[15deg]"></div>
+<div class="text-center">
+<span class="block text-2xl font-black">72%</span>
+<span class="text-[10px] text-outline font-bold uppercase tracking-tighter">Utilized</span>
+</div>
+</div>
+</div>
+<div class="mt-6 grid grid-cols-2 gap-4">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-secondary"></div>
+<span class="text-xs font-medium">Horeca</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-tertiary"></div>
+<span class="text-xs font-medium">Real Estate</span>
+</div>
+</div>
+</div>
+<!-- Governance Panel -->
+<div class="bg-black text-white p-6 rounded-lg shadow-xl relative overflow-hidden">
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="gavel">gavel</span>
+<span class="text-[10px] font-bold tracking-widest uppercase text-surface-container-highest">GOVERNANCE PROPOSAL #242</span>
+</div>
+<h3 class="text-lg font-bold leading-tight mb-2">Increase Dividend Payout ratio for Brewery Tokens?</h3>
+<p class="text-xs text-outline-variant mb-6 leading-relaxed">Proposal aims to increase distribution frequency from quarterly to monthly for all Class-A holders.</p>
+<div class="flex gap-3">
+<button class="flex-1 bg-white text-black py-3 rounded-full text-xs font-bold active:scale-95 transition-all">Vote YES</button>
+<button class="flex-1 bg-surface-container-high/20 border border-surface-container-high/30 text-white py-3 rounded-full text-xs font-bold active:scale-95 transition-all">Vote NO</button>
+</div>
+</div>
+<!-- Artistic background element -->
+<div class="absolute -right-12 -bottom-12 w-48 h-48 bg-secondary/10 rounded-full blur-3xl"></div>
+</div>
+</section>
+<!-- Section 4: Secondary Market -->
+<section>
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-xl font-bold tracking-tight">Marketplace</h2>
+<button class="text-xs font-semibold text-secondary">Exchange</button>
+</div>
+<div class="bg-surface-container-lowest rounded-lg border border-outline-variant/15 overflow-hidden">
+<table class="w-full">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="px-4 py-3 text-left text-[10px] font-bold text-outline uppercase tracking-widest">Asset</th>
+<th class="px-4 py-3 text-right text-[10px] font-bold text-outline uppercase tracking-widest">Price</th>
+<th class="px-4 py-3 text-right text-[10px] font-bold text-outline uppercase tracking-widest">Trade</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low">
+<tr>
+<td class="px-4 py-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-xs font-bold">BH</div>
+<div>
+<span class="block text-sm font-bold">BREW-H</span>
+<span class="block text-[10px] text-outline">Brewery Hub</span>
+</div>
+</div>
+</td>
+<td class="px-4 py-4 text-right">
+<span class="block text-sm font-bold">₹542</span>
+<span class="block text-[10px] text-green font-bold">+2.4%</span>
+</td>
+<td class="px-4 py-4 text-right">
+<button class="text-xs font-bold bg-primary text-white px-4 py-1.5 rounded-full">Buy</button>
+</td>
+</tr>
+<tr>
+<td class="px-4 py-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-xs font-bold">SW</div>
+<div>
+<span class="block text-sm font-bold">SOL-W</span>
+<span class="block text-[10px] text-outline">Solstice Work</span>
+</div>
+</div>
+</td>
+<td class="px-4 py-4 text-right">
+<span class="block text-sm font-bold">₹1,205</span>
+<span class="block text-[10px] text-error font-bold">-0.8%</span>
+</td>
+<td class="px-4 py-4 text-right">
+<button class="text-xs font-bold bg-primary text-white px-4 py-1.5 rounded-full">Buy</button>
+</td>
+</tr>
+<tr>
+<td class="px-4 py-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-xs font-bold">AP</div>
+<div>
+<span class="block text-sm font-bold">ART-P</span>
+<span class="block text-[10px] text-outline">Artisanal Piz</span>
+</div>
+</div>
+</td>
+<td class="px-4 py-4 text-right">
+<span class="block text-sm font-bold">₹820</span>
+<span class="block text-[10px] text-green font-bold">+5.1%</span>
+</td>
+<td class="px-4 py-4 text-right">
+<button class="text-xs font-bold bg-primary text-white px-4 py-1.5 rounded-full">Buy</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center h-20 pb-4 px-6 bg-white/80 dark:bg-black/80 backdrop-blur-xl z-50 rounded-t-[32px] shadow-[0_-10px_30px_rgba(0,0,0,0.03)]">
+<button class="flex flex-col items-center justify-center text-black dark:text-white scale-110 font-['Inter'] text-[10px] font-semibold tracking-widest uppercase active:scale-90 transition-all duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="grid_view" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span>Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-600 font-['Inter'] text-[10px] font-semibold tracking-widest uppercase hover:text-black dark:hover:text-white active:scale-90 transition-all duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="currency_exchange">currency_exchange</span>
+<span>Trade</span>
+</button>
+<button class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-600 font-['Inter'] text-[10px] font-semibold tracking-widest uppercase hover:text-black dark:hover:text-white active:scale-90 transition-all duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="account_balance">account_balance</span>
+<span>Governance</span>
+</button>
+<button class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-600 font-['Inter'] text-[10px] font-semibold tracking-widest uppercase hover:text-black dark:hover:text-white active:scale-90 transition-all duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span>Profile</span>
+</button>
+</nav>
+</body></html>

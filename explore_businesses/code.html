@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#ffffff",
+                    "surface-dim": "#dadada",
+                    "error": "#ba1a1a",
+                    "primary-fixed": "#5e5e5e",
+                    "surface-bright": "#f9f9f9",
+                    "secondary": "#732ee4",
+                    "outline-variant": "#c6c6c6",
+                    "inverse-surface": "#303030",
+                    "surface-container": "#eeeeee",
+                    "tertiary-fixed": "#00687b",
+                    "secondary-fixed": "#d2bbff",
+                    "on-tertiary": "#aeecff",
+                    "surface-variant": "#e2e2e2",
+                    "on-tertiary-container": "#ffffff",
+                    "on-error": "#ffffff",
+                    "primary-container": "#3b3b3b",
+                    "surface": "#f9f9f9",
+                    "on-surface-variant": "#474747",
+                    "on-primary-fixed-variant": "#e2e2e2",
+                    "surface-tint": "#5e5e5e",
+                    "on-primary-container": "#ffffff",
+                    "surface-container-high": "#e8e8e8",
+                    "tertiary-container": "#008097",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary": "#00424f",
+                    "surface-container-low": "#f3f3f3",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#ffffff",
+                    "background": "#f9f9f9",
+                    "inverse-primary": "#c6c6c6",
+                    "on-secondary-fixed": "#25005a",
+                    "on-tertiary-fixed-variant": "#aeecff",
+                    "on-primary": "#e2e2e2",
+                    "tertiary-fixed-dim": "#004e5d",
+                    "on-secondary-fixed-variant": "#4c00a9",
+                    "on-secondary-container": "#25005a",
+                    "primary": "#000000",
+                    "on-background": "#1b1b1b",
+                    "outline": "#777777",
+                    "on-surface": "#1b1b1b",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#bb9aff",
+                    "secondary-container": "#deccff",
+                    "primary-fixed-dim": "#474747",
+                    "inverse-on-surface": "#f1f1f1",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-error-container": "#410002"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .signature-gradient {
+            background: linear-gradient(135deg, #000000 0%, #3B3B3B 100%);
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface">
+<!-- TopAppBar -->
+<header class="bg-white/80 dark:bg-black/80 backdrop-blur-xl fixed top-0 w-full z-50 shadow-[0_20px_40px_rgba(0,0,0,0.04)]">
+<div class="flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="active:scale-98 transition-transform duration-200 hover:opacity-70">
+<span class="material-symbols-outlined text-black dark:text-white" data-icon="menu">menu</span>
+</button>
+<h1 class="text-xl font-bold tracking-tighter text-black dark:text-white font-['Inter'] tracking-tight">FRACTXON</h1>
+</div>
+<div class="hidden md:flex gap-8">
+<span class="font-['Inter'] text-sm font-semibold text-black dark:text-white transition-opacity cursor-pointer">Overview</span>
+<span class="font-['Inter'] text-sm text-gray-500 dark:text-gray-400 hover:opacity-70 transition-opacity cursor-pointer">Assets</span>
+<span class="font-['Inter'] text-sm text-gray-500 dark:text-gray-400 hover:opacity-70 transition-opacity cursor-pointer">Portfolio</span>
+<span class="font-['Inter'] text-sm text-gray-500 dark:text-gray-400 hover:opacity-70 transition-opacity cursor-pointer">Governance</span>
+<span class="font-['Inter'] text-sm text-gray-500 dark:text-gray-400 hover:opacity-70 transition-opacity cursor-pointer">Market</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="active:scale-98 transition-transform duration-200 hover:opacity-70">
+<span class="material-symbols-outlined text-black dark:text-white" data-icon="notifications">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto">
+<!-- Hero Search Section -->
+<section class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="max-w-2xl">
+<h2 class="text-[3.5rem] font-bold leading-none tracking-tight mb-4">Curated Assets</h2>
+<p class="text-on-surface-variant text-lg max-w-md">Institutional-grade business fractions. Hand-picked for the modern digital curator.</p>
+</div>
+<div class="relative w-full md:w-96 group">
+<input class="w-full h-14 pl-14 pr-6 bg-surface-container-low border-none rounded-full focus:bg-surface-container-lowest focus:ring-0 transition-all duration-300 peer" placeholder="Search businesses..." type="text"/>
+<div class="absolute left-5 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</div>
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-[2px] bg-primary transition-all duration-500 peer-focus:w-full"></div>
+</div>
+</div>
+</section>
+<!-- Category Filters -->
+<section class="mb-12 overflow-x-auto no-scrollbar">
+<div class="flex gap-3 min-w-max">
+<button class="px-8 py-3 bg-primary text-on-primary-container rounded-full text-sm font-semibold tracking-wide signature-gradient">All Classes</button>
+<button class="px-8 py-3 bg-surface-container-highest text-on-surface rounded-full text-sm font-semibold tracking-wide hover:bg-surface-container-high transition-colors">Real Estate</button>
+<button class="px-8 py-3 bg-surface-container-highest text-on-surface rounded-full text-sm font-semibold tracking-wide hover:bg-surface-container-high transition-colors">Horeca</button>
+<button class="px-8 py-3 bg-surface-container-highest text-on-surface rounded-full text-sm font-semibold tracking-wide hover:bg-surface-container-high transition-colors">Tech</button>
+<button class="px-8 py-3 bg-surface-container-highest text-on-surface rounded-full text-sm font-semibold tracking-wide hover:bg-surface-container-high transition-colors">Energy</button>
+</div>
+</section>
+<!-- Bento Grid Business Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Business Card 1: Large Featured -->
+<div class="lg:col-span-2 group bg-surface-container-low rounded-lg overflow-hidden flex flex-col md:flex-row">
+<div class="md:w-1/2 h-64 md:h-auto relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Modern glass corporate headquarters architecture at twilight with warm interior lights and blue hour sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuGKiuPE0r8LHgXZKSj4GbO6mLByMcMvSKOq3cYF-owjvVqv_IKBGaVCj1oFCCjB5QYHoQ9OgYeJQnI7-U58a5LYNDE_nX5yNVhl757KZK8uLHV93lIFR8w0dUTXkabbklefFAKYNrzFOz0xcEJF-JQjZvjhNd7j4-ZHOhxRU2IaO0dM6kGn44aoEj-3KtYbktwnL5F_TAuZIXXdyIQWMRpLoZWVxI2YatYtWvPlq9br4bVtKQTXkJ2W-Apj09Te8VHy38qLcm7pQ"/>
+<div class="absolute top-6 left-6 flex gap-2">
+<span class="bg-primary/80 backdrop-blur-md text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">Real Estate</span>
+<span class="bg-gold/90 backdrop-blur-md text-black text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">Verified</span>
+</div>
+</div>
+<div class="md:w-1/2 p-8 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-bold tracking-tight">The Meridian Plaza</h3>
+<span class="material-symbols-outlined text-secondary" data-icon="star" data-weight="fill">star</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Prime commercial office space in the heart of the financial district. Full occupancy with blue-chip tenants.</p>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div>
+<p class="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-1">Target ROI</p>
+<p class="text-2xl font-bold text-green">12.4%</p>
+</div>
+<div>
+<p class="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-1">Liquidity</p>
+<p class="text-2xl font-bold">High</p>
+</div>
+</div>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary-container rounded-full text-sm font-bold signature-gradient active:scale-[0.98] transition-transform">View Details</button>
+</div>
+</div>
+<!-- Business Card 2: Horeca -->
+<div class="bg-surface-container-low rounded-lg overflow-hidden flex flex-col">
+<div class="h-48 relative overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Luxurious boutique hotel interior with minimalist mid-century modern furniture and floor-to-ceiling windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgg4dw7ey4B_O8zd_nHNupcGUETi6uphYm25iR3rQQzJlhxk2hKfWrAjMVU2MOzdj3yZknPbLJUAoSMZNGJutqOeI7cex_y6aqcsPA-mJ4IV1nxe3_NqcsgdFaRaj8rY7fr7jaV3XNNgPu46FWCvOnQerhJCno-yO_aY_9Zodhf5guom1wm_5wAavpQRsuEAQrPWyM8VqiBeNNhsYv-ZwbE7k8oWoe9awz5w5cpEUD2BpT0rwkovLzCrmDJoPlWfjVrTREpp3rJlg"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary/80 backdrop-blur-md text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">Horeca</span>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-xl font-bold tracking-tight mb-2">Lumina Boutique Hotel</h3>
+<p class="text-on-surface-variant text-xs mb-6">Fractional ownership in a high-yield hospitality asset with 90% average seasonal occupancy.</p>
+<div class="flex justify-between items-end mt-auto">
+<div>
+<p class="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-1">Annual Yield</p>
+<p class="text-xl font-bold text-green">8.2%</p>
+</div>
+<button class="px-6 py-3 bg-surface-container-highest rounded-full text-[10px] font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-all">Details</button>
+</div>
+</div>
+</div>
+<!-- Business Card 3: Tech -->
+<div class="bg-surface-container-low rounded-lg overflow-hidden flex flex-col">
+<div class="h-48 relative overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Sleek server room with rows of dark computer racks glowing with neon blue LED lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxjK_knd70xQ2jm4qEMSAjrokisWg6eXFdJNts5TdhAsv8ZCF2DhHHMzqc9qy5c56x8NeevuHnnsxP0-AVIjZEBqedHsy2f7tDNkvbsUFFGXvjHvkuqg5Haq5uxA1sRSBKv60wN69QbiNnlVQ2xUSNtjnpkRAg2Trd5quvQN1rPFrCnXpUJSfbOKW03iId2hFgoEp4OG0DFQRytfX84D4HMF_3_4dm-I5oeHdtf60n6WOlWlHiRcdRni079lvaSzaWz8XO-Vu7u3Y"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary/80 backdrop-blur-md text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">Tech</span>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-xl font-bold tracking-tight mb-2">Nexus Data Core</h3>
+<p class="text-on-surface-variant text-xs mb-6">Strategic investment in sustainable cloud infrastructure serving emerging markets.</p>
+<div class="flex justify-between items-end mt-auto">
+<div>
+<p class="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-1">Projected ROI</p>
+<p class="text-xl font-bold text-green">21.8%</p>
+</div>
+<button class="px-6 py-3 bg-surface-container-highest rounded-full text-[10px] font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-all">Details</button>
+</div>
+</div>
+</div>
+<!-- Business Card 4: Energy (Special) -->
+<div class="bg-surface-container-low rounded-lg overflow-hidden flex flex-col group">
+<div class="h-48 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Wide shot of massive wind turbine farm in a grassy field under a bright blue sky at dawn" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARVYX3mJ5WNGM5VlSsPdBPBbp-v94V84VgkcXzEvDvyGE7RCyC9dBhJ69bUmzracRMoRaBodr7Z0S45YWzRrq6Quin9zs2bHpwmhhlkliTrPqnMvqukDRB9K1wAo3IgEjYsl0XB7Y6gGOy6p8pwMonUf0QUWWWBDr70guV4fHy7ZIpMf5SMs3a4IBD0aXoNM0-a4HZPNhhXdq1H2XBznv1A_WPglZnSJmmqxLEs1KvmEBwznPEJCLtW-VVMh0iopZm1CVkAPWmDpU"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-container/90 backdrop-blur-md text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">Energy</span>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-xl font-bold tracking-tight mb-2">Aeolus Wind Farm</h3>
+<p class="text-on-surface-variant text-xs mb-6">Stable dividend payouts from renewable energy generation assets with government backing.</p>
+<div class="flex justify-between items-end mt-auto">
+<div>
+<p class="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-1">Stable yield</p>
+<p class="text-xl font-bold text-green">6.5%</p>
+</div>
+<button class="px-6 py-3 bg-surface-container-highest rounded-full text-[10px] font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-all">Details</button>
+</div>
+</div>
+</div>
+<!-- Business Card 5: Real Estate (Asymmetric Grid) -->
+<div class="bg-surface-container-low rounded-lg overflow-hidden flex flex-col group">
+<div class="h-48 relative overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Abstract architectural shot of a skyscraper's geometric facade reflecting sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHVbj_K018YSvKR_GOrgPUE2LAHfX1LUQ_UO-eesz4e9Rkf_DHLfN9tspEsil9VOQjLMKeipyB352LlQRWPizoimhMU-s0Q_0kv-FaUB1PvA8_Ik4FYPuPTgb40TlkdDpO6WV2dU7H07sFQhnK9m83AqsWDvcbKHpnU7ovIH4stsCgm2Ui9Avd3VRCG0-ZqF9gF5SeFts7Md3e19-RkqVrnKUUQdqMhaTLcLv0hr4p0Xo0TmFdAG_79BzKlH-2enCGV3HaH8fQF9I"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary/80 backdrop-blur-md text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">Real Estate</span>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-xl font-bold tracking-tight mb-2">Vertex Urban Lofts</h3>
+<p class="text-on-surface-variant text-xs mb-6">High-end residential units in growing tech hubs. Capital appreciation focused asset.</p>
+<div class="flex justify-between items-end mt-auto">
+<div>
+<p class="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-1">Growth Forecast</p>
+<p class="text-xl font-bold text-green">15.2%</p>
+</div>
+<button class="px-6 py-3 bg-surface-container-highest rounded-full text-[10px] font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-all">Details</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center h-20 pb-4 px-6 bg-white/80 dark:bg-black/80 backdrop-blur-xl z-50 rounded-t-[32px] shadow-[0_-10px_30px_rgba(0,0,0,0.03)]">
+<div class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-600 active:scale-90 transition-all duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="grid_view">grid_view</span>
+<span class="font-['Inter'] text-[10px] font-semibold tracking-widest uppercase">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-black dark:text-white scale-110 active:scale-90 transition-all duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="currency_exchange">currency_exchange</span>
+<span class="font-['Inter'] text-[10px] font-semibold tracking-widest uppercase">Trade</span>
+</div>
+<div class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-600 active:scale-90 transition-all duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="account_balance">account_balance</span>
+<span class="font-['Inter'] text-[10px] font-semibold tracking-widest uppercase">Governance</span>
+</div>
+<div class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-600 active:scale-90 transition-all duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-['Inter'] text-[10px] font-semibold tracking-widest uppercase">Profile</span>
+</div>
+</nav>
+<!-- Floating Action Button for Filter/Sort -->
+<div class="fixed bottom-24 right-6 md:bottom-10 md:right-10 z-40">
+<button class="w-14 h-14 rounded-full bg-primary text-white shadow-xl flex items-center justify-center signature-gradient hover:scale-110 active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span>
+</button>
+</div>
+</body></html>
